@@ -1,0 +1,371 @@
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE FIRST
+   ======================================== */
+
+/* ========================================
+   MOBILE DEVICES (up to 768px)
+   ======================================== */
+
+@media (max-width: 768px) {
+    
+    /* Navigation */
+    .hamburger {
+        display: flex;
+    }
+    
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 70%;
+        max-width: 300px;
+        background: var(--white);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        transition: right 0.4s ease;
+        box-shadow: -5px 0 15px var(--shadow);
+    }
+    
+    .nav-links.active {
+        right: 0;
+    }
+    
+    .nav-link {
+        color: var(--text-dark);
+        font-size: 1.1rem;
+    }
+    
+    .nav-link::after {
+        background: var(--primary-color);
+    }
+    
+    /* Hero Section */
+    .hero {
+        background-attachment: scroll;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .cta-button {
+        padding: 0.9rem 2rem;
+        font-size: 0.95rem;
+    }
+    
+    /* Sections */
+    .about,
+    .blog,
+    .contact {
+        padding: 3rem 0;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .section-description {
+        font-size: 1rem;
+    }
+    
+    /* Blog Grid */
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .blog-title {
+        font-size: 1.2rem;
+    }
+    
+    /* Footer */
+    .footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer p {
+        font-size: 0.9rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE DEVICES (up to 480px)
+   ======================================== */
+
+@media (max-width: 480px) {
+    
+    .navbar {
+        padding: 1rem 4%;
+    }
+    
+    .logo {
+        font-size: 1.3rem;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-description {
+        font-size: 0.95rem;
+        margin-bottom: 2rem;
+    }
+    
+    .cta-button {
+        padding: 0.8rem 1.8rem;
+        font-size: 0.9rem;
+    }
+    
+    .section-title {
+        font-size: 1.7rem;
+    }
+    
+    .section-description {
+        font-size: 0.95rem;
+    }
+    
+    .blog-grid {
+        gap: 1.2rem;
+    }
+    
+    .blog-image {
+        height: 200px;
+    }
+    
+    .blog-content {
+        padding: 1.2rem;
+    }
+    
+    .nav-links {
+        width: 80%;
+    }
+}
+
+/* ========================================
+   TABLETS (769px to 1024px)
+   ======================================== */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .hero-description {
+        font-size: 1.2rem;
+    }
+    
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 2.3rem;
+    }
+}
+
+/* ========================================
+   LARGE TABLETS & SMALL DESKTOPS (1025px to 1200px)
+   ======================================== */
+
+@media (min-width: 1025px) and (max-width: 1200px) {
+    
+    .container {
+        padding: 0 40px;
+    }
+    
+    .blog-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ========================================
+   LARGE DESKTOPS (1201px and above)
+   ======================================== */
+
+@media (min-width: 1201px) {
+    
+    .hero-title {
+        font-size: 4rem;
+    }
+    
+    .hero-description {
+        font-size: 1.4rem;
+    }
+    
+    .blog-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 3rem;
+    }
+    
+    .section-description {
+        font-size: 1.2rem;
+    }
+}
+
+/* ========================================
+   LANDSCAPE ORIENTATION FOR MOBILE
+   ======================================== */
+
+@media (max-height: 600px) and (orientation: landscape) {
+    
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding: 6rem 0 4rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .nav-links {
+        width: 50%;
+        padding: 2rem;
+    }
+}
+
+/* ========================================
+   TOUCH DEVICE OPTIMIZATIONS
+   ======================================== */
+
+@media (hover: none) and (pointer: coarse) {
+    
+    /* Increase touch target sizes */
+    .nav-link {
+        padding: 0.5rem;
+    }
+    
+    .hamburger {
+        padding: 0.5rem;
+    }
+    
+    .cta-button {
+        min-height: 48px;
+    }
+    
+    .read-more {
+        display: inline-block;
+        padding: 0.5rem 0;
+    }
+    
+    /* Remove hover effects on touch devices */
+    .blog-card:hover {
+        transform: none;
+    }
+    
+    .blog-card:active {
+        transform: scale(0.98);
+    }
+}
+
+/* ========================================
+   HIGH RESOLUTION DISPLAYS
+   ======================================== */
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    
+    /* Optimize images for retina displays */
+    .blog-image img {
+        image-rendering: -webkit-optimize-contrast;
+    }
+}
+
+/* ========================================
+   REDUCED MOTION FOR ACCESSIBILITY
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* ========================================
+   DARK MODE SUPPORT
+   ======================================== */
+
+@media (prefers-color-scheme: dark) {
+    
+    /* Optional: Add dark mode styles if needed */
+    /* Uncomment and customize as needed
+    
+    :root {
+        --text-dark: #f9fafb;
+        --text-light: #d1d5db;
+        --bg-light: #1f2937;
+        --white: #111827;
+    }
+    
+    .navbar.scrolled {
+        background: #1f2937;
+    }
+    
+    .blog-card {
+        background: #1f2937;
+    }
+    
+    */
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+
+@media print {
+    
+    .navbar,
+    .hamburger,
+    .cta-button,
+    .footer {
+        display: none;
+    }
+    
+    .hero {
+        height: auto;
+        padding: 2rem 0;
+        background: none;
+    }
+    
+    .hero-overlay {
+        display: none;
+    }
+    
+    .hero-title,
+    .hero-description {
+        color: var(--text-dark);
+    }
+    
+    .blog-card {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+}
